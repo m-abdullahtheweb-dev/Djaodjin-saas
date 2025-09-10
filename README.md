@@ -1,4 +1,4 @@
-DjaoDjin-SaaS
+DjaoDjin-SaaS.
 =============
 
 [![Documentation Status](https://readthedocs.org/projects/djaodjin-saas/badge/?version=latest)](https://djaodjin-saas.readthedocs.io/en/latest/?badge=latest)
